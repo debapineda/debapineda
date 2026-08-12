@@ -3,7 +3,7 @@
 
 <p align="center">
   Motivada, resiliente y apasionada por la robótica, la automatización y los sistemas electrónicos.
-  Actualmente cursando el 4to semestre en la Universidad Autónoma de Nuevo León (UANL).
+  Actualmente cursando el 5to semestre en la Universidad Autónoma de Nuevo León (UANL).
 </p>
 
 <p align="center">
